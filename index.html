@@ -1,0 +1,1241 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="theme-color" content="#04301f" />
+<title>DB손해보험 1월 과정 안내 | 부산 서면 사옥</title>
+<meta name="description" content="부업·N잡·프리랜서, 시간 여유 있는 분 누구나 부담 없이. DB손해보험 1월 과정 안내 (부산 서면 사옥)." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;800&display=swap" />
+<style>
+  *,*::before,*::after{box-sizing:border-box}
+  :root{
+    --ink:#12211c;
+    --ink-2:#46564f;
+    --muted:#7d8b85;
+    --line:#e7e1d4;
+    --line-2:#efe9dc;
+    --cream:#fbf8f1;
+    --paper:#ffffff;
+    --em-900:#04301f;
+    --em-800:#06503a;
+    --em-700:#086a45;
+    --em-600:#0c8354;
+    --em-100:#dff2e8;
+    --em-50:#eff8f2;
+    --gold:#d9a441;
+    --gold-soft:#f8ecd0;
+    --shadow-sm:0 1px 2px rgba(18,33,28,.06), 0 6px 18px -12px rgba(18,33,28,.35);
+    --shadow-md:0 2px 6px rgba(18,33,28,.06), 0 18px 40px -28px rgba(18,33,28,.45);
+    --shadow-lg:0 30px 80px -40px rgba(4,48,31,.55), 0 10px 30px -18px rgba(4,48,31,.35);
+    --r-lg:24px;
+    --r-md:18px;
+    --r-sm:12px;
+    --head-h:58px;
+    --nav-h:76px;
+    --font:'Pretendard Variable',Pretendard,'Noto Sans KR',-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Malgun Gothic',system-ui,sans-serif;
+  }
+  html,body{margin:0;padding:0}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    font-family:var(--font);
+    color:var(--ink);
+    -webkit-tap-highlight-color:transparent;
+    background:#e9e4d8;
+    background-image:radial-gradient(1200px 600px at 50% -10%, #f6f2e8 0%, #e4dfd2 60%, #dcd6c7 100%);
+    -webkit-font-smoothing:antialiased;
+    line-height:1.55;
+    letter-spacing:-0.01em;
+  }
+  button{font-family:inherit;cursor:pointer;border:0;background:none;color:inherit}
+  input,textarea,select{font-family:inherit;font-size:16px}
+  a{color:inherit;text-decoration:none}
+
+  /* ── 스테이지 ───────────────────────────── */
+  .stage{min-height:100vh;min-height:100dvh;display:flex;align-items:center;justify-content:center;padding:0}
+
+  .deck{
+    position:relative;
+    width:100%;
+    height:100vh;
+    height:100dvh;
+    display:flex;
+    flex-direction:column;
+    overflow:hidden;
+    background:var(--cream);
+    isolation:isolate;
+  }
+  .deck-bg{
+    position:absolute;inset:0;z-index:0;
+    background:
+      radial-gradient(120% 80% at 12% 0%, #0d7a51 0%, rgba(13,122,81,0) 55%),
+      radial-gradient(90% 70% at 92% 8%, #0a6b48 0%, rgba(10,107,72,0) 60%),
+      radial-gradient(140% 100% at 50% 110%, #02281a 0%, rgba(2,40,26,0) 70%),
+      linear-gradient(168deg,#06533a 0%,#043c2a 45%,#022a1c 100%);
+    opacity:0;
+    transition:opacity .55s ease;
+    pointer-events:none;
+  }
+  .deck-bg::after{
+    content:"";
+    position:absolute;inset:0;
+    background-image:radial-gradient(rgba(255,255,255,.10) 1px, transparent 1px);
+    background-size:22px 22px;
+    -webkit-mask-image:radial-gradient(120% 80% at 50% 20%, #000 0%, transparent 75%);
+            mask-image:radial-gradient(120% 80% at 50% 20%, #000 0%, transparent 75%);
+    opacity:.5;
+  }
+  .deck[data-step="0"] .deck-bg{opacity:1}
+
+  /* ── 상단 바 ──────────────────────────── */
+  .topbar{
+    position:relative;z-index:5;
+    height:var(--head-h);
+    flex:0 0 auto;
+    display:flex;align-items:center;justify-content:space-between;
+    padding:0 20px;
+    padding-top:env(safe-area-inset-top,0);
+    height:calc(var(--head-h) + env(safe-area-inset-top,0));
+    color:var(--ink);
+    transition:color .45s ease;
+  }
+  .deck[data-step="0"] .topbar{color:#eaf6ef}
+  .brand{display:flex;align-items:center;gap:8px;font-size:13px;font-weight:700;letter-spacing:-0.01em}
+  .brand .dot{
+    width:9px;height:9px;border-radius:50%;
+    background:var(--em-600);
+    box-shadow:0 0 0 3px rgba(12,131,84,.18);
+    transition:background .4s, box-shadow .4s;
+  }
+  .deck[data-step="0"] .brand .dot{background:#8ce3b4;box-shadow:0 0 0 4px rgba(140,227,180,.22)}
+  .brand span{font-weight:500;opacity:.62;font-size:12.5px}
+  .counter{font-size:14px;font-weight:700;font-variant-numeric:tabular-nums;letter-spacing:.02em;opacity:.9}
+  .counter b{font-weight:800}
+  .counter span{opacity:.55;font-weight:600;font-size:12.5px;margin-left:1px}
+
+  /* ── 진행 바 ─────────────────────────── */
+  .progress{
+    position:relative;z-index:5;flex:0 0 auto;
+    display:flex;gap:6px;padding:0 20px 12px;
+  }
+  .progress i{
+    flex:1;height:3px;border-radius:99px;
+    background:rgba(18,33,28,.12);
+    transition:background .4s ease, transform .4s ease;
+  }
+  .deck[data-step="0"] .progress i{background:rgba(255,255,255,.22)}
+  .progress i.on{background:var(--em-600)}
+  .deck[data-step="0"] .progress i.on{background:#9cebbe}
+
+  /* ── 카드 영역 ───────────────────────── */
+  .viewport{position:relative;z-index:2;flex:1 1 auto;overflow:hidden}
+  .track{
+    display:flex;
+    height:100%;
+    width:100%;
+    will-change:transform;
+    transition:transform .48s cubic-bezier(.22,.68,.24,1);
+    touch-action:pan-y;
+  }
+  .card{
+    flex:0 0 100%;
+    width:100%;
+    height:100%;
+    overflow-y:auto;
+    overflow-x:hidden;
+    -webkit-overflow-scrolling:touch;
+    overscroll-behavior:contain;
+    padding:4px 20px 10px;
+    scrollbar-width:none;
+  }
+  .card::-webkit-scrollbar{display:none}
+
+  /* 등장 애니메이션 */
+  [data-anim]{opacity:1}
+  .card.is-active [data-anim]{
+    animation:rise .62s cubic-bezier(.2,.7,.2,1) both;
+    animation-delay:var(--d,0ms);
+  }
+  @keyframes rise{
+    from{opacity:0;transform:translateY(14px)}
+    to{opacity:1;transform:none}
+  }
+
+  /* ── 카드 1 : 히어로 ─────────────────── */
+  .card-hero{
+    color:#f2fbf6;
+    display:flex;flex-direction:column;
+    justify-content:space-between;
+    padding-bottom:14px;
+  }
+  .hero-top{display:flex;justify-content:center;padding-top:6px}
+  .badge{
+    display:inline-flex;align-items:center;gap:7px;
+    padding:7px 14px;border-radius:999px;
+    font-size:12.5px;font-weight:700;letter-spacing:.01em;
+    color:#0b3c29;
+    background:linear-gradient(180deg,#f7e2b6,#e9c982);
+    box-shadow:0 6px 18px -10px rgba(0,0,0,.55), inset 0 1px 0 rgba(255,255,255,.6);
+  }
+  .badge svg{width:13px;height:13px;flex:0 0 auto}
+  .hero-body{flex:1 1 auto;display:flex;flex-direction:column;justify-content:center;padding:10px 0 0}
+  .hero-bottom{flex:0 0 auto;padding-top:12px}
+  .eyebrow{
+    display:inline-block;font-size:11.5px;font-weight:800;
+    letter-spacing:.16em;text-transform:uppercase;
+    color:var(--em-700);margin-bottom:10px;
+  }
+  .deck[data-step="0"] .eyebrow{color:#a8e7c5}
+  h1{
+    margin:0 0 13px;
+    font-size:clamp(28px,8.6vw,34px);
+    line-height:1.29;
+    font-weight:800;
+    letter-spacing:-0.038em;
+  }
+  h1 .accent{
+    position:relative;
+    color:#ffd88f;
+    white-space:nowrap;
+  }
+  .hero-sub{
+    margin:0 0 20px;
+    font-size:14.8px;line-height:1.78;
+    color:#c6e6d5;
+    font-weight:500;
+    max-width:34ch;
+  }
+  .hero-sub strong{color:#fff;font-weight:700}
+
+  .chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
+  .chip{
+    display:inline-flex;align-items:center;gap:6px;
+    padding:8px 12px;border-radius:11px;
+    font-size:12.5px;font-weight:700;
+    color:#eafff4;
+    background:rgba(255,255,255,.10);
+    border:1px solid rgba(255,255,255,.16);
+    backdrop-filter:blur(6px);
+  }
+  .chip svg{width:13px;height:13px;opacity:.9}
+
+  .cta-stack{display:flex;flex-direction:column;gap:10px}
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:8px;
+    width:100%;padding:16px 20px;border-radius:16px;
+    font-size:15.5px;font-weight:800;letter-spacing:-0.02em;
+    transition:transform .16s ease, box-shadow .2s ease, background .2s ease, color .2s;
+    -webkit-tap-highlight-color:transparent;
+  }
+  .btn:active{transform:scale(.985)}
+  .btn-primary{
+    background:linear-gradient(180deg,#0e8d5b,#076541);
+    color:#fff;
+    box-shadow:0 12px 26px -14px rgba(6,90,58,.75), inset 0 1px 0 rgba(255,255,255,.18);
+  }
+  .btn-primary:hover{background:linear-gradient(180deg,#119a64,#06603d)}
+  .btn-light{
+    background:#ffffff;color:#0a3d29;
+    box-shadow:0 14px 30px -18px rgba(0,0,0,.8);
+  }
+  .btn-ghost-light{
+    background:rgba(255,255,255,.06);
+    border:1px solid rgba(255,255,255,.22);
+    color:#e7f6ee;
+    font-weight:700;font-size:14px;padding:13px 18px;
+  }
+  .btn-ghost-light:hover{background:rgba(255,255,255,.12)}
+  .btn-outline{
+    background:#fff;color:var(--ink-2);
+    border:1px solid var(--line);font-weight:700;
+    box-shadow:var(--shadow-sm);
+  }
+  .btn-outline:hover{border-color:#d7cfbe;background:#fdfcf8}
+  .btn-dark{background:var(--em-800);color:#fff;box-shadow:var(--shadow-md)}
+  .btn-dark:hover{background:var(--em-700)}
+  .btn:disabled{opacity:.62;cursor:default;transform:none}
+  .cta-note{
+    display:flex;align-items:center;justify-content:center;gap:6px;
+    font-size:12px;color:#a9cdbb;font-weight:600;margin-top:2px;
+  }
+
+  .swipe-hint{
+    display:flex;align-items:center;justify-content:center;gap:7px;
+    font-size:11.5px;font-weight:600;color:#9fc4b1;
+    letter-spacing:.02em;margin-top:14px;
+  }
+  .deck.dragging{cursor:grabbing;-webkit-user-select:none;user-select:none}
+  .deck.dragging .track{transition:none}
+  .deck.dragging .card{pointer-events:none}
+  .swipe-hint .arrow{
+    display:inline-block;animation:nudge 1.9s ease-in-out infinite;
+  }
+  @keyframes nudge{0%,100%{transform:translateX(0)}50%{transform:translateX(4px)}}
+
+  /* ── 공통 카드 헤더 ──────────────────── */
+  .sec-head{padding:4px 2px 11px}
+  .sec-head h2{
+    margin:0 0 5px;
+    font-size:21.8px;font-weight:800;letter-spacing:-0.035em;line-height:1.32;
+  }
+  .sec-head p{margin:0;font-size:13.5px;color:var(--ink-2);line-height:1.6;font-weight:500}
+  .sec-eyebrow{
+    display:inline-block;font-size:11px;font-weight:800;letter-spacing:.16em;
+    color:var(--em-700);text-transform:uppercase;margin-bottom:8px;
+  }
+
+  /* ── 카드 2 : 장점 ───────────────────── */
+  .benefits{display:flex;flex-direction:column;gap:7px}
+  .benefit{
+    position:relative;
+    display:flex;gap:12px;
+    padding:13px 14px 13px 13px;
+    background:var(--paper);
+    border:1px solid var(--line-2);
+    border-radius:var(--r-md);
+    box-shadow:var(--shadow-sm);
+  }
+  .benefit .num{
+    flex:0 0 auto;
+    width:32px;height:32px;border-radius:10px;
+    display:flex;align-items:center;justify-content:center;
+    background:var(--em-50);
+    border:1px solid #d9eee2;
+    color:var(--em-700);
+  }
+  .benefit .num svg{width:17px;height:17px}
+  .benefit h3{
+    margin:0 0 3px;font-size:14.6px;font-weight:800;letter-spacing:-0.025em;line-height:1.4;
+  }
+  .benefit p{margin:0;font-size:12.5px;line-height:1.58;color:var(--ink-2);font-weight:500}
+  .benefit .tag{
+    display:inline-block;margin-top:6px;
+    font-size:11px;font-weight:800;letter-spacing:-0.01em;
+    color:var(--em-700);background:var(--em-50);
+    padding:3px 8px;border-radius:7px;
+  }
+  .card-note{
+    display:flex;gap:8px;align-items:flex-start;
+    margin-top:8px;padding:9px 13px;
+    background:var(--gold-soft);
+    border:1px solid #f0dfb6;
+    border-radius:14px;
+    font-size:12.2px;line-height:1.6;color:#6b5426;font-weight:600;
+  }
+  .card-note svg{width:15px;height:15px;flex:0 0 auto;margin-top:2px;color:#a97c1c}
+
+  /* ── 카드 3 : 추천 + FAQ + 장소 ──────── */
+  .fit-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:0;
+    background:var(--paper);border:1px solid var(--line-2);border-radius:var(--r-md);
+    box-shadow:var(--shadow-sm);overflow:hidden}
+  .fit-list li{
+    display:flex;gap:10px;align-items:flex-start;
+    padding:9px 14px;font-size:12.9px;font-weight:600;line-height:1.48;color:#22332c;
+    border-top:1px solid var(--line-2);
+  }
+  .fit-list li:first-child{border-top:0}
+  .fit-list .ck{
+    flex:0 0 auto;width:19px;height:19px;border-radius:50%;
+    background:var(--em-600);color:#fff;
+    display:flex;align-items:center;justify-content:center;margin-top:1px;
+  }
+  .fit-list .ck svg{width:11px;height:11px}
+
+  .sub-title{
+    display:flex;align-items:baseline;gap:8px;
+    margin:14px 2px 7px;
+    font-size:15.5px;font-weight:800;letter-spacing:-0.03em;
+  }
+  .sub-title small{font-size:11.5px;font-weight:700;color:var(--muted);letter-spacing:0}
+
+  .faq{display:flex;flex-direction:column;gap:5px}
+  .faq details{
+    background:var(--paper);
+    border:1px solid var(--line-2);
+    border-radius:14px;
+    overflow:hidden;
+    transition:border-color .2s, box-shadow .2s;
+  }
+  .faq details[open]{border-color:#cfe6da;box-shadow:0 10px 24px -20px rgba(6,90,58,.6)}
+  .faq summary{
+    display:flex;align-items:center;gap:9px;
+    padding:9px 13px;
+    font-size:12.9px;font-weight:700;letter-spacing:-0.02em;
+    cursor:pointer;list-style:none;color:#1b2b25;
+  }
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary .q{
+    flex:0 0 auto;width:20px;height:20px;border-radius:6px;
+    background:var(--em-50);color:var(--em-700);
+    display:flex;align-items:center;justify-content:center;
+    font-size:11px;font-weight:800;
+  }
+  .faq summary .arrow{
+    margin-left:auto;flex:0 0 auto;width:16px;height:16px;color:#a9b5af;
+    transition:transform .3s ease;
+  }
+  .faq details[open] summary .arrow{transform:rotate(180deg);color:var(--em-700)}
+  .faq .a{
+    padding:0 15px 15px 45px;
+    font-size:12.8px;line-height:1.72;color:var(--ink-2);font-weight:500;
+    animation:rise .35s ease both;
+  }
+  .faq .a b{color:var(--ink);font-weight:700}
+
+  .place{
+    margin-top:11px;
+    display:flex;gap:11px;align-items:flex-start;
+    padding:11px 12px;
+    background:linear-gradient(180deg,#f4faf6,#eef7f1);
+    border:1px solid #dceee4;
+    border-radius:var(--r-md);
+  }
+  .place .pin{
+    flex:0 0 auto;width:34px;height:34px;border-radius:11px;background:#fff;
+    display:flex;align-items:center;justify-content:center;color:var(--em-700);
+    border:1px solid #dceee4;
+  }
+  .place .pin svg{width:17px;height:17px}
+  .place .lbl{font-size:10.5px;font-weight:800;letter-spacing:.12em;color:var(--em-700);text-transform:uppercase}
+  .place .nm{font-size:13.6px;font-weight:800;letter-spacing:-0.025em;margin:1px 0 1px}
+  .place .addr{font-size:11.8px;line-height:1.5;color:var(--ink-2);font-weight:500}
+
+  /* ── 카드 4 : 신청 폼 ────────────────── */
+  .card-form{padding-bottom:0}
+  .card-form .sec-head h2{font-size:21px}
+  .form-card{
+    position:relative;
+    background:var(--paper);
+    border:1px solid var(--line-2);
+    border-radius:var(--r-lg);
+    padding:14px 14px 10px;
+    box-shadow:var(--shadow-md);
+  }
+  .field{margin-bottom:10px}
+  .field:last-of-type{margin-bottom:0}
+  .field > label,.field > .flabel{
+    display:flex;align-items:center;gap:4px;
+    font-size:12.4px;font-weight:700;color:#28382f;margin-bottom:4px;letter-spacing:-0.01em;
+  }
+  .req{color:#d95757;font-weight:800}
+  .opt{color:var(--muted);font-weight:600;font-size:11.5px}
+  .input,textarea.input{
+    width:100%;
+    padding:10px 12px;
+    border:1px solid #ddd6c7;
+    border-radius:12px;
+    background:#fdfcf8;
+    color:var(--ink);
+    font-size:15px;font-weight:600;
+    transition:border-color .18s, box-shadow .18s, background .18s;
+    outline:none;
+    -webkit-appearance:none;appearance:none;
+  }
+  .input::placeholder{color:#a9aea8;font-weight:500;font-size:13.6px}
+  .input:focus{background:#fff;border-color:var(--em-600);box-shadow:0 0 0 3.5px rgba(12,131,84,.13)}
+  textarea.input{resize:none;height:54px;min-height:54px;line-height:1.45;padding-top:9px}
+  .row2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+
+  .seg{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+  .seg label{position:relative;display:block;cursor:pointer}
+  .seg input{position:absolute;opacity:0;width:0;height:0}
+  .seg .box{
+    display:flex;align-items:center;justify-content:center;
+    height:44px;border-radius:12px;
+    border:1px solid #ddd6c7;background:#fdfcf8;
+    font-size:13.5px;font-weight:700;color:#4b5b53;
+    transition:all .18s ease;
+  }
+  .seg input:checked + .box{
+    background:var(--em-800);border-color:var(--em-800);color:#fff;
+    box-shadow:0 8px 18px -12px rgba(6,80,58,.9);
+  }
+  .seg input:focus-visible + .box{box-shadow:0 0 0 3.5px rgba(12,131,84,.16)}
+
+  .quick{display:flex;flex-wrap:wrap;gap:5px;margin-top:6px}
+  .quick button{
+    flex:0 0 auto;
+    padding:5px 9px;border-radius:8px;
+    font-size:11px;font-weight:700;color:#4d5d55;
+    background:#f5f2ea;border:1px solid #e6dfd0;
+    transition:all .15s;white-space:nowrap;
+  }
+  .quick button:hover{background:#eef7f1;border-color:#cfe6da;color:var(--em-700)}
+
+  .agree{
+    margin-top:10px;
+    padding:10px 11px;
+    background:#f8f7f2;
+    border:1px solid #e9e3d6;
+    border-radius:13px;
+  }
+  .agree-head{display:flex;gap:9px;align-items:flex-start}
+  .agree-head input{
+    width:18px;height:18px;margin:1px 0 0;flex:0 0 auto;
+    accent-color:#086a45;cursor:pointer;
+  }
+  .agree-head label{font-size:12.8px;font-weight:700;color:#22332c;cursor:pointer;line-height:1.45}
+  .agree details{margin-top:6px;border-top:1px solid #e9e3d6;padding-top:6px}
+  .agree summary{
+    font-size:11.5px;font-weight:700;color:var(--muted);cursor:pointer;list-style:none;
+    display:flex;align-items:center;gap:5px;
+  }
+  .agree summary::-webkit-details-marker{display:none}
+  .agree summary svg{width:12px;height:12px;transition:transform .25s}
+  .agree details[open] summary svg{transform:rotate(180deg)}
+  .agree .terms{font-size:11.3px;line-height:1.68;color:#6f7c75;margin-top:7px;font-weight:500}
+  .agree .terms p{margin:0 0 3px}
+  .agree .terms strong{color:#4c5c54;font-weight:700}
+
+  .form-error{
+    display:none;
+    margin-top:12px;padding:11px 13px;
+    background:#fdf0f0;border:1px solid #f3cfcf;border-radius:12px;
+    font-size:12.3px;font-weight:600;color:#b03c3c;line-height:1.55;
+  }
+  .form-error.show{display:block}
+
+  .submit-wrap{margin-top:0}
+  .submit-bar{
+    position:sticky;bottom:0;z-index:4;
+    display:flex;align-items:center;gap:9px;
+    margin:12px -14px -10px;
+    padding:10px 14px calc(12px + env(safe-area-inset-bottom,0));
+    background:linear-gradient(180deg, rgba(255,255,255,0), #fff 32%);
+    border-radius:0 0 23px 23px;
+  }
+  .submit-bar.hide{display:none}
+  .btn-back{
+    flex:0 0 auto;width:50px;height:50px;border-radius:15px;
+    display:flex;align-items:center;justify-content:center;
+    background:#fff;border:1px solid var(--line);color:var(--ink-2);
+    box-shadow:var(--shadow-sm);
+  }
+  .btn-back svg{width:17px;height:17px}
+  .submit-bar .btn{flex:1 1 auto}
+  .tiny-note{
+    margin-top:0;text-align:center;
+    font-size:11px;color:var(--muted);font-weight:600;line-height:1.5;
+  }
+  .note-line{
+    display:flex;align-items:center;justify-content:center;gap:5px;
+    margin-top:11px;font-size:11px;color:var(--muted);font-weight:600;
+  }
+  .note-line svg{width:12px;height:12px;flex:0 0 auto}
+
+  .success{display:none;text-align:center;padding:10px 4px 6px}
+  .success.show{display:block;animation:rise .5s ease both}
+  .success .mark{
+    width:56px;height:56px;border-radius:50%;margin:0 auto 14px;
+    background:linear-gradient(180deg,#e3f6ec,#cdeedd);
+    display:flex;align-items:center;justify-content:center;color:var(--em-700);
+    box-shadow:inset 0 1px 0 #fff, 0 12px 26px -18px rgba(6,90,58,.7);
+  }
+  .success .mark svg{width:28px;height:28px}
+  .success h3{margin:0 0 8px;font-size:19px;font-weight:800;letter-spacing:-0.03em}
+  .success p{margin:0 0 4px;font-size:13.3px;color:var(--ink-2);line-height:1.7;font-weight:500}
+  .success .again{
+    margin-top:14px;display:inline-block;font-size:12.5px;font-weight:700;
+    color:var(--em-700);text-decoration:underline;text-underline-offset:3px;
+  }
+  .success .restart{
+    display:block;margin:10px auto 0;font-size:12px;font-weight:600;color:var(--muted);
+  }
+  .card-form.done{display:flex;flex-direction:column;justify-content:center;padding-bottom:22px}
+  .next-steps{
+    margin:16px 0 2px;padding-top:12px;border-top:1px solid var(--line-2);text-align:left;
+  }
+  .next-steps .st{display:flex;gap:9px;align-items:flex-start;padding:6px 2px}
+  .next-steps .n{
+    flex:0 0 auto;width:19px;height:19px;border-radius:50%;
+    background:var(--em-50);color:var(--em-700);border:1px solid #d9eee2;
+    font-size:10.5px;font-weight:800;display:flex;align-items:center;justify-content:center;margin-top:1px;
+  }
+  .next-steps b{font-size:12.4px;font-weight:800;color:#22332c;display:block;letter-spacing:-0.02em}
+  .next-steps p{margin:0;font-size:11.5px;color:var(--muted);font-weight:500;line-height:1.5}
+
+  /* ── 하단 내비게이션 ─────────────────── */
+  .nav{
+    position:relative;z-index:6;flex:0 0 auto;
+    display:flex;align-items:center;gap:10px;
+    padding:12px 20px calc(14px + env(safe-area-inset-bottom,0));
+    background:linear-gradient(180deg, rgba(251,248,241,0), rgba(251,248,241,.92) 38%, var(--cream));
+  }
+  .deck[data-step="0"] .nav{
+    background:linear-gradient(180deg, rgba(2,40,26,0), rgba(2,36,24,.55) 45%, rgba(2,32,21,.82));
+  }
+  .nav-main{
+    flex:1 1 auto;
+    display:flex;align-items:center;justify-content:center;gap:8px;
+    padding:14px 18px;border-radius:15px;
+    font-size:14.5px;font-weight:800;letter-spacing:-0.02em;
+    background:linear-gradient(180deg,#0e8d5b,#076541);
+    color:#fff;
+    box-shadow:0 14px 28px -18px rgba(6,90,58,.9), inset 0 1px 0 rgba(255,255,255,.16);
+    transition:transform .16s ease, opacity .2s;
+  }
+  .nav-main:active{transform:scale(.985)}
+  .deck[data-step="0"] .nav-main{background:#fff;color:#0a3d29;box-shadow:0 14px 30px -20px rgba(0,0,0,.8)}
+  .nav-main .nxt{transition:transform .2s}
+  .nav-main:hover .nxt{transform:translateX(2px)}
+  .nav-prev{
+    flex:0 0 auto;width:52px;height:50px;border-radius:15px;
+    display:flex;align-items:center;justify-content:center;
+    border:1px solid var(--line);background:#fff;color:var(--ink-2);
+    transition:opacity .2s, background .2s;
+    box-shadow:var(--shadow-sm);
+  }
+  .nav-prev svg{width:18px;height:18px}
+  .deck[data-step="0"] .nav-prev{
+    background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.2);color:#e7f6ee;
+    box-shadow:none;
+  }
+  .nav-prev[disabled]{opacity:.32;pointer-events:none}
+  .nav[data-last="1"]{display:none}
+  .nav-last{
+    flex:1 1 auto;display:none;
+    align-items:center;justify-content:center;gap:7px;
+    padding:14px 18px;border-radius:15px;
+    font-size:13.5px;font-weight:700;color:var(--ink-2);
+    background:#fff;border:1px solid var(--line);
+    box-shadow:var(--shadow-sm);
+  }
+  .nav[data-last="1"] .nav-last{display:flex}
+  .nav-last svg{width:15px;height:15px}
+
+  /* ── 데스크톱 : 카드 덱 프레임 ───────── */
+  @media (min-width:640px){
+    .stage{padding:26px 20px}
+    .deck{
+      width:min(430px,100%);
+      height:min(880px, calc(100vh - 52px));
+      height:min(880px, calc(100dvh - 52px));
+      border-radius:34px;
+      box-shadow:var(--shadow-lg), 0 0 0 1px rgba(255,255,255,.5) inset;
+    }
+    body{
+      background:#e8e3d6;
+      background-image:
+        radial-gradient(900px 500px at 18% 0%, #f7f3ea 0%, rgba(247,243,234,0) 60%),
+        radial-gradient(1000px 700px at 100% 100%, #ded8c8 0%, rgba(222,216,200,0) 60%);
+    }
+    .card{padding-left:24px;padding-right:24px}
+    .topbar{padding-left:24px;padding-right:24px}
+    .progress{padding-left:24px;padding-right:24px}
+    .nav{padding-left:24px;padding-right:24px}
+  }
+  @media (max-height:760px){
+    .hero-sub{font-size:14px;line-height:1.7}
+    .benefit{padding:11px 13px 11px 12px}
+    .benefit p{font-size:12.2px;line-height:1.52}
+    .benefit .tag{margin-top:4px}
+    .faq summary{padding:8px 12px}
+    .fit-list li{padding:8px 13px}
+    .card-note{font-size:11.8px;padding:8px 12px}
+  }
+  @media (prefers-reduced-motion:reduce){
+    .track{transition:none}
+    .card.is-active [data-anim]{animation:none}
+    .swipe-hint .arrow{animation:none}
+  }
+</style>
+</head>
+<body>
+<div class="stage">
+  <div class="deck" id="deck" data-step="0">
+    <div class="deck-bg" aria-hidden="true"></div>
+
+    <!-- 상단 바 -->
+    <header class="topbar">
+      <div class="brand">
+        <span class="dot" aria-hidden="true"></span>
+        <span class="name">DB손해보험</span>
+        <span>· 부산 서면 사옥</span>
+      </div>
+      <div class="counter" aria-live="polite"><b id="cur-step">1</b><span>/4</span></div>
+    </header>
+
+    <div class="progress" id="progress" aria-hidden="true">
+      <i class="on"></i><i></i><i></i><i></i>
+    </div>
+
+    <div class="viewport" id="viewport">
+      <div class="track" id="track">
+
+        <!-- ── 카드 1 ───────────────────── -->
+        <section class="card card-hero is-active" id="card-1" aria-label="1월 과정 소개">
+          <div class="hero-top" data-anim style="--d:40ms">
+            <span class="badge">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v3M12 19v3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M2 12h3M19 12h3M4.9 19.1L7 17M17 7l2.1-2.1"/></svg>
+              부산 서면 사옥 · 1월 과정 안내
+            </span>
+          </div>
+
+          <div class="hero-body">
+            <span class="eyebrow" data-anim style="--d:110ms">January, new start</span>
+            <h1 data-anim style="--d:170ms">
+              돈 버는 일,<br />
+              1월엔 <span class="accent">가볍게</span> 시작해요
+            </h1>
+            <p class="hero-sub" data-anim style="--d:240ms">
+              부업·N잡이 궁금한 분, 시간 여유 있는 프리랜서,
+              육아휴직·실업급여 중인 분까지.<br />
+              <strong>부담 없이 들으러 오세요.</strong> 하루만 들어도 괜찮아요.
+            </p>
+
+            <div class="chips" data-anim style="--d:310ms">
+              <span class="chip">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
+                수료금 지원
+              </span>
+              <span class="chip">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
+                부분 참여 가능
+              </span>
+              <span class="chip">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
+                근무 강요 0%
+              </span>
+            </div>
+          </div>
+
+          <div class="hero-bottom">
+            <div class="cta-stack" data-anim style="--d:380ms">
+              <button class="btn btn-light" type="button" data-goto="1">
+                4장으로 핵심만 보기
+                <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </button>
+              <button class="btn btn-ghost-light" type="button" data-goto="3">상담 신청 바로 하기</button>
+              <p class="cta-note">
+                <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+                1분이면 4장 다 읽어요
+              </p>
+            </div>
+
+            <div class="swipe-hint" data-anim style="--d:460ms">
+              옆으로 넘겨 보세요 <span class="arrow">→</span>
+            </div>
+          </div>
+        </section>
+
+        <!-- ── 카드 2 ───────────────────── -->
+        <section class="card" id="card-2" aria-label="이 과정의 장점">
+          <div class="sec-head">
+            <span class="sec-eyebrow" data-anim style="--d:40ms">Why this course</span>
+            <h2 data-anim style="--d:90ms">왜 이 과정일까요?</h2>
+            <p data-anim style="--d:140ms">돈도, 시간도, 자유도 — 셋 다 챙기는 방식이에요.</p>
+          </div>
+
+          <div class="benefits">
+            <article class="benefit" data-anim style="--d:190ms">
+              <div class="num" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="6" width="19" height="13" rx="3"/><circle cx="12" cy="12.5" r="2.6"/><path d="M6 6V5a2 2 0 012-2h8a2 2 0 012 2v1"/></svg>
+              </div>
+              <div>
+                <h3>과정별 수료금 지급</h3>
+                <p>각 과정을 마치면 소정의 수료금을 드려요. 매일 나오지 않아도, 되는 날만 참여해도 괜찮습니다.</p>
+                <span class="tag">부분 참여 OK</span>
+              </div>
+            </article>
+
+            <article class="benefit" data-anim style="--d:240ms">
+              <div class="num" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 00-4-4H6a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="3.4"/><path d="M22 21v-2a4 4 0 00-3-3.87M16 3.5a3.4 3.4 0 010 6.6"/></svg>
+              </div>
+              <div>
+                <h3>대상은 넓게, 조건은 가볍게</h3>
+                <p>프리랜서·육아휴직·실업급여·N잡 준비 중 모두 가능해요. 경력과 전공은 상관없습니다.</p>
+                <span class="tag">누구나 참여 가능</span>
+              </div>
+            </article>
+
+            <article class="benefit" data-anim style="--d:290ms">
+              <div class="num" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M7 21h10M12 17v4"/><path d="M5 4h14v5a7 7 0 01-14 0V4z"/><path d="M9 9l2 2 4-4"/></svg>
+              </div>
+              <div>
+                <h3>자격증 후 근무는 100% 자유</h3>
+                <p>취득 이후 활동 여부는 전적으로 본인 선택이에요. 실적을 강요하지 않습니다.</p>
+                <span class="tag">강요 없음</span>
+              </div>
+            </article>
+
+            <article class="benefit" data-anim style="--d:340ms">
+              <div class="num" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.5l7.5 3v6c0 4.6-3.1 8.6-7.5 10-4.4-1.4-7.5-5.4-7.5-10v-6l7.5-3z"/><path d="M9 12l2 2 4-4.5"/></svg>
+              </div>
+              <div>
+                <h3>평생 쓰는 보험 지식</h3>
+                <p>내 보험·가족 보험을 스스로 점검하는 눈. 어려운 약관을 내 편으로 읽는 법을 배웁니다.</p>
+                <span class="tag">한 번 배우면 평생</span>
+              </div>
+            </article>
+          </div>
+
+          <div class="card-note" data-anim style="--d:400ms">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 16v-4M12 8.2v.1"/></svg>
+            <span>수료금 금액과 지급 기준은 과정마다 달라요. 상담 때 정확하게 안내드립니다.</span>
+          </div>
+        </section>
+
+        <!-- ── 카드 3 ───────────────────── -->
+        <section class="card" id="card-3" aria-label="추천 대상, 자주 묻는 질문, 오시는 곳">
+          <div class="sec-head">
+            <span class="sec-eyebrow" data-anim style="--d:40ms">Fit for you</span>
+            <h2 data-anim style="--d:90ms">이런 분께 잘 맞아요</h2>
+            <p data-anim style="--d:140ms">하나라도 해당되면, 편하게 들으러 오세요.</p>
+          </div>
+
+          <ul class="fit-list" data-anim style="--d:180ms">
+            <li><span class="ck" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></span>두 번째 수입원을 만들고 싶어요</li>
+            <li><span class="ck" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></span>프리랜서·1인 사업자로 시간을 직접 씁니다</li>
+            <li><span class="ck" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></span>육아휴직·실업급여 기간에 자격증 하나 갖고 싶어요</li>
+            <li><span class="ck" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></span>우리 가족 보험료와 보장이 늘 궁금했어요</li>
+            <li><span class="ck" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></span>새로운 일, 부담 없이 시작해 보고 싶어요</li>
+          </ul>
+
+          <div class="sub-title" data-anim style="--d:240ms">자주 묻는 질문 <small>눌러서 펼치기</small></div>
+
+          <div class="faq" data-anim style="--d:280ms">
+            <details>
+              <summary><span class="q" aria-hidden="true">Q</span>꼭 근무해야 하나요?
+                <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+              </summary>
+              <div class="a"><b>아니요.</b> 자격증 취득까지만 하셔도 됩니다. 이후 활동·근무 여부는 본인이 정해요.</div>
+            </details>
+            <details>
+              <summary><span class="q" aria-hidden="true">Q</span>시간이 불규칙한데 참여할 수 있나요?
+                <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+              </summary>
+              <div class="a"><b>네.</b> 과정별로 부분 참여가 가능해, 되는 날만 들으셔도 됩니다. 상담 때 일정을 함께 맞춰요.</div>
+            </details>
+            <details>
+              <summary><span class="q" aria-hidden="true">Q</span>수료금은 어떻게 받나요?
+                <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+              </summary>
+              <div class="a">과정별 <b>이수 기준</b>을 채우면 지급됩니다. 과정마다 기준과 금액이 달라 상담 시 정확히 안내드려요.</div>
+            </details>
+            <details>
+              <summary><span class="q" aria-hidden="true">Q</span>경력이 없어도 되나요?
+                <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+              </summary>
+              <div class="a"><b>네.</b> 전공·경력과 무관하게 기초부터 차근차근 시작합니다.</div>
+            </details>
+          </div>
+
+          <div class="place" data-anim style="--d:330ms">
+            <div class="pin" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 1116 0z"/><circle cx="12" cy="10" r="2.8"/></svg>
+            </div>
+            <div>
+              <div class="lbl">오시는 곳</div>
+              <div class="nm">DB손해보험 부산 서면 사옥</div>
+              <div class="addr">부산 부산진구 부전동 (서면) · 신청하시면 상세 일정과 오시는 길을 안내드려요.</div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ── 카드 4 ───────────────────── -->
+        <section class="card card-form" id="card-4" aria-label="상담 신청">
+          <div class="sec-head">
+            <span class="sec-eyebrow" data-anim style="--d:40ms">Application</span>
+            <h2 data-anim style="--d:90ms">1월 과정, 가볍게 물어보세요</h2>
+            <p data-anim style="--d:140ms">담당자가 확인 후 순서대로 연락드려요. 영업 전화는 드리지 않습니다.</p>
+          </div>
+
+          <div class="form-card" data-anim style="--d:180ms">
+            <form id="apply-form" novalidate>
+              <div class="field">
+                <label for="f-name">이름 <span class="req">*</span></label>
+                <input class="input" type="text" id="f-name" name="name" required placeholder="홍길동" autocomplete="name" />
+              </div>
+
+              <div class="row2">
+                <div class="field">
+                  <label for="f-age">나이 <span class="req">*</span></label>
+                  <input class="input" type="number" id="f-age" name="age" required min="19" max="99" inputmode="numeric" placeholder="34" />
+                </div>
+                <div class="field">
+                  <span class="flabel">성별 <span class="req">*</span></span>
+                  <div class="seg" role="radiogroup" aria-label="성별">
+                    <label>
+                      <input type="radio" name="gender" value="여성" checked />
+                      <span class="box">여성</span>
+                    </label>
+                    <label>
+                      <input type="radio" name="gender" value="남성" />
+                      <span class="box">남성</span>
+                    </label>
+                  </div>
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="f-phone">전화번호 <span class="req">*</span></label>
+                <input class="input" type="tel" id="f-phone" name="phone" required inputmode="numeric" maxlength="13" placeholder="010-0000-0000" autocomplete="tel" />
+              </div>
+
+              <div class="field">
+                <label for="f-job">현재 상황 / 직업 <span class="req">*</span></label>
+                <input class="input" type="text" id="f-job" name="job" required placeholder="예: 직장인, 프리랜서, 육아휴직 중" />
+                <div class="quick" id="quick-job">
+                  <button type="button">프리랜서</button>
+                  <button type="button">직장인</button>
+                  <button type="button">주부</button>
+                  <button type="button">육아휴직 중</button>
+                  <button type="button">N잡 준비 중</button>
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="f-note">궁금한 점 <span class="opt">선택</span></label>
+                <textarea class="input" id="f-note" name="note" placeholder="예: 수료금 기준이 궁금해요 / 평일 저녁만 가능해요"></textarea>
+              </div>
+
+              <div class="agree">
+                <div class="agree-head">
+                  <input type="checkbox" id="f-agree" required />
+                  <label for="f-agree">[필수] 개인정보 수집 및 이용에 동의합니다.</label>
+                </div>
+                <details>
+                  <summary>
+                    자세히 보기
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+                  </summary>
+                  <div class="terms">
+                    <p><strong>1. 수집·이용 목적:</strong> 교육과정 안내, 상담 및 수료금 지급 안내</p>
+                    <p><strong>2. 수집 항목:</strong> 이름, 나이, 성별, 전화번호, 현재 직업(상황), 문의사항</p>
+                    <p><strong>3. 보유 및 이용 기간:</strong> 안내 종료 시까지 보유 후 지체 없이 파기 (동의 철회 시 즉시 파기)</p>
+                    <p style="color:#98a29c">* 동의를 거부할 권리가 있으며, 거부 시 상담 신청이 제한됩니다.</p>
+                  </div>
+                </details>
+              </div>
+
+              <div class="form-error" id="form-error" role="alert"></div>
+            </form>
+
+            <div class="success" id="success">
+              <div class="mark" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>
+              </div>
+              <h3>신청이 접수되었습니다</h3>
+              <p>남겨주신 번호로 담당자가 확인 후<br />편한 시간에 연락드릴게요.</p>
+              <p style="font-size:12px;color:#8b9892">1월 과정 일정과 수료금 기준도 함께 안내드립니다.</p>
+
+              <div class="next-steps">
+                <div class="st"><span class="n">1</span><div><b>담당자 확인</b><p>영업일 기준 하루 안에 신청 내용을 확인해요</p></div></div>
+                <div class="st"><span class="n">2</span><div><b>전화 안내</b><p>편한 시간에 맞춰 연락드려요</p></div></div>
+                <div class="st"><span class="n">3</span><div><b>1월 과정 안내</b><p>일정과 수료금 기준을 자세히 알려드려요</p></div></div>
+              </div>
+
+              <button type="button" class="again" id="again-btn">추가로 신청하기</button>
+              <button type="button" class="restart" id="restart-success">처음부터 다시 보기</button>
+            </div>
+
+            <div class="submit-bar" id="submit-bar">
+              <button class="btn-back" id="btn-back" type="button" aria-label="이전 카드로">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 18l-6-6 6-6"/></svg>
+              </button>
+              <button class="btn btn-dark" type="submit" form="apply-form" id="submit-btn">상담 신청하기</button>
+            </div>
+          </div>
+        </section>
+
+      </div>
+    </div>
+
+    <!-- 하단 내비게이션 -->
+    <nav class="nav" id="nav" aria-label="카드 이동">
+      <button class="nav-prev" id="btn-prev" type="button" aria-label="이전 카드" disabled>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 18l-6-6 6-6"/></svg>
+      </button>
+      <button class="nav-main" id="btn-next" type="button">
+        <span id="next-label">다음</span>
+        <svg class="nxt" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </button>
+      <button class="nav-last" id="btn-restart" type="button">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7"/><path d="M3 4v5h5"/></svg>
+        처음부터 다시 보기
+      </button>
+    </nav>
+  </div>
+</div>
+
+<script>
+(function () {
+  'use strict';
+
+  /* ── 설정 ─────────────────────────────── */
+  var NOTIFY_EMAIL = 'ahtbd@naver.com';
+  var NOTIFY_SUBJECT = '[DB손해보험 1월 과정] 새 상담 신청이 도착했습니다';
+
+  /* ── 카드 덱 ──────────────────────────── */
+  var deck = document.getElementById('deck');
+  var viewport = document.getElementById('viewport');
+  var track = document.getElementById('track');
+  var cards = Array.prototype.slice.call(track.querySelectorAll('.card'));
+  var segs = Array.prototype.slice.call(document.querySelectorAll('#progress i'));
+  var curStep = document.getElementById('cur-step');
+  var btnPrev = document.getElementById('btn-prev');
+  var btnNext = document.getElementById('btn-next');
+  var btnRestart = document.getElementById('btn-restart');
+  var nextLabel = document.getElementById('next-label');
+  var nav = document.getElementById('nav');
+  var LAST = cards.length - 1;
+  var NEXT_LABELS = ['장점 보기', '추천 대상 보기', '신청서 쓰기'];
+  var index = 0;
+
+  function render() {
+    track.style.transform = 'translate3d(' + (-index * 100) + '%,0,0)';
+    deck.setAttribute('data-step', String(index));
+    curStep.textContent = String(index + 1);
+
+    segs.forEach(function (s, i) { s.classList.toggle('on', i <= index); });
+
+    cards.forEach(function (c, i) {
+      var active = i === index;
+      if (active && !c.classList.contains('is-active')) {
+        // 등장 애니메이션 재생
+        c.classList.add('is-active');
+        void c.offsetWidth;
+      } else if (!active) {
+        c.classList.remove('is-active');
+      }
+    });
+
+    btnPrev.disabled = index === 0;
+    nav.setAttribute('data-last', index === LAST ? '1' : '0');
+    if (index < LAST) nextLabel.textContent = NEXT_LABELS[index] || '다음';
+  }
+
+  function go(i) {
+    var target = Math.max(0, Math.min(LAST, i));
+    if (target === index) return;
+    index = target;
+    render();
+  }
+
+  btnPrev.addEventListener('click', function () { go(index - 1); });
+  btnNext.addEventListener('click', function () { go(index + 1); });
+  btnRestart.addEventListener('click', function () { go(0); });
+
+  Array.prototype.forEach.call(document.querySelectorAll('[data-goto]'), function (b) {
+    b.addEventListener('click', function () { go(parseInt(b.getAttribute('data-goto'), 10)); });
+  });
+
+  /* ── 터치/마우스 스와이프 ──────────────── */
+  var startX = 0, startY = 0, dx = 0, dragging = false, decided = false, width = 0;
+
+  viewport.addEventListener('pointerdown', function (e) {
+    if (e.pointerType === 'mouse' && e.button !== 0) return;
+    width = viewport.clientWidth || 360;
+    startX = e.clientX; startY = e.clientY;
+    dx = 0; dragging = false; decided = false;
+    track.style.transition = 'none';
+  });
+
+  viewport.addEventListener('pointermove', function (e) {
+    if (e.buttons === 0 && e.pointerType === 'mouse' && !dragging) return;
+    var mx = e.clientX - startX;
+    var my = e.clientY - startY;
+
+    if (!decided) {
+      if (Math.abs(mx) < 6 && Math.abs(my) < 6) return;
+      decided = true;
+      dragging = Math.abs(mx) > Math.abs(my) * 1.15;
+      if (!dragging) {
+        track.style.transition = '';
+        return;
+      }
+      deck.classList.add('dragging');
+    }
+    if (!dragging) return;
+
+    dx = mx;
+    if ((index === 0 && dx > 0) || (index === LAST && dx < 0)) dx *= 0.32; // 끝단 저항
+    track.style.transform = 'translate3d(calc(' + (-index * 100) + '% + ' + dx + 'px),0,0)';
+  });
+
+  function endDrag() {
+    if (!dragging) {
+      track.style.transition = '';
+      return;
+    }
+    deck.classList.remove('dragging');
+    var threshold = Math.min(90, width * 0.18);
+    track.style.transition = '';
+    if (dx < -threshold) go(index + 1);
+    else if (dx > threshold) go(index - 1);
+    else render();
+    dragging = false; decided = false; dx = 0;
+  }
+
+  viewport.addEventListener('pointerup', endDrag);
+  viewport.addEventListener('pointercancel', endDrag);
+  viewport.addEventListener('pointerleave', function () { if (dragging) endDrag(); });
+
+  /* ── 키보드 ───────────────────────────── */
+  document.addEventListener('keydown', function (e) {
+    var t = e.target;
+    if (t && (t.tagName === 'INPUT' || t.tagName === 'TEXTAREA' || t.tagName === 'SELECT')) return;
+    if (e.key === 'ArrowRight') { go(index + 1); }
+    else if (e.key === 'ArrowLeft') { go(index - 1); }
+  });
+
+  /* ── 전화번호 자동 하이픈 ──────────────── */
+  var phone = document.getElementById('f-phone');
+  phone.addEventListener('input', function () {
+    var n = phone.value.replace(/[^0-9]/g, '').slice(0, 11);
+    if (n.length <= 3) phone.value = n;
+    else if (n.length <= 7) phone.value = n.slice(0, 3) + '-' + n.slice(3);
+    else phone.value = n.slice(0, 3) + '-' + n.slice(3, 7) + '-' + n.slice(7);
+  });
+
+  /* ── 현재 상황 빠른 선택 ───────────────── */
+  var jobInput = document.getElementById('f-job');
+  Array.prototype.forEach.call(document.querySelectorAll('#quick-job button'), function (b) {
+    b.addEventListener('click', function () {
+      jobInput.value = b.textContent.trim();
+      jobInput.focus();
+    });
+  });
+
+  /* ── 신청 처리 ────────────────────────── */
+  var form = document.getElementById('apply-form');
+  var submitBtn = document.getElementById('submit-btn');
+  var submitBar = document.getElementById('submit-bar');
+  var errorBox = document.getElementById('form-error');
+  var successBox = document.getElementById('success');
+  var againBtn = document.getElementById('again-btn');
+  var btnBack = document.getElementById('btn-back');
+  var restartSuccess = document.getElementById('restart-success');
+  var card4 = document.getElementById('card-4');
+  var fName = document.getElementById('f-name');
+  var fAge = document.getElementById('f-age');
+  var fPhone = document.getElementById('f-phone');
+  var fJob = document.getElementById('f-job');
+  var fNote = document.getElementById('f-note');
+  var fAgree = document.getElementById('f-agree');
+
+  function nowString() {
+    var d = new Date();
+    var p = function (v) { return String(v).padStart(2, '0'); };
+    return d.getFullYear() + '-' + p(d.getMonth() + 1) + '-' + p(d.getDate()) +
+      ' ' + p(d.getHours()) + ':' + p(d.getMinutes());
+  }
+
+  function showError(msg) {
+    errorBox.textContent = msg;
+    errorBox.classList.add('show');
+    errorBox.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+  }
+
+  function notifyByEmail(entry) {
+    var body = {
+      _subject: NOTIFY_SUBJECT,
+      _template: 'table',
+      _captcha: 'false',
+      '이름': entry.name,
+      '나이': entry.age,
+      '성별': entry.gender,
+      '전화번호': entry.phone,
+      '현재 상황': entry.job,
+      '문의사항': entry.note || '-',
+      '접수 시각': entry.created_at,
+      '접수 경로': '1월 과정 · 4장 카드형 페이지'
+    };
+    return fetch('https://formsubmit.co/ajax/' + NOTIFY_EMAIL, {
+      method: 'POST',
+      headers: {
+        'Content-Type': 'application/json',
+        'Accept': 'application/json'
+      },
+      body: JSON.stringify(body)
+    }).then(function (res) {
+      if (!res.ok) throw new Error('메일 알림 실패 (' + res.status + ')');
+      return true;
+    });
+  }
+
+  function validate() {
+    if (!fName.value.trim()) return '이름을 입력해 주세요.';
+    if (!fAge.value || Number(fAge.value) < 19) return '나이를 확인해 주세요. (만 19세 이상)';
+    var digits = fPhone.value.replace(/[^0-9]/g, '');
+    if (digits.length < 10) return '전화번호를 정확히 입력해 주세요.';
+    if (!fJob.value.trim()) return '현재 상황이나 직업 종류를 알려 주세요.';
+    if (!fAgree.checked) return '개인정보 수집 및 이용에 동의해 주세요.';
+    return '';
+  }
+
+  function showForm() {
+    form.reset();
+    successBox.classList.remove('show');
+    submitBar.classList.remove('hide');
+    card4.classList.remove('done');
+    form.style.display = '';
+    errorBox.classList.remove('show');
+  }
+
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    errorBox.classList.remove('show');
+
+    var problem = validate();
+    if (problem) { showError(problem); return; }
+
+    var genderInput = form.querySelector('input[name="gender"]:checked');
+    var entry = {
+      id: Date.now(),
+      created_at: nowString(),
+      name: fName.value.trim(),
+      age: fAge.value.trim(),
+      gender: genderInput ? genderInput.value : '여성',
+      phone: fPhone.value.trim(),
+      job: fJob.value.trim(),
+      note: (fNote.value || '').trim(),
+      privacy_agreed: true,
+      status: '신규접수',
+      admin_memo: ''
+    };
+
+    submitBtn.disabled = true;
+    var original = submitBtn.textContent;
+    submitBtn.textContent = '접수 중...';
+
+    notifyByEmail(entry).then(function () {
+      submitBtn.disabled = false;
+      submitBtn.textContent = original;
+      form.reset();
+      form.style.display = 'none';
+      submitBar.classList.add('hide');
+      successBox.classList.add('show');
+      card4.classList.add('done');
+      successBox.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+    }).catch(function (err) {
+      submitBtn.disabled = false;
+      submitBtn.textContent = original;
+      console.error(err);
+      showError('접수 중 문제가 생겼어요. 잠시 후 다시 시도해 주세요. 계속 안 되면 담당자에게 직접 연락 주세요.');
+    });
+  });
+
+  againBtn.addEventListener('click', function () {
+    showForm();
+    form.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+  });
+
+  restartSuccess.addEventListener('click', function () {
+    showForm();
+    go(0);
+  });
+
+  btnBack.addEventListener('click', function () { go(index - 1); });
+
+  render();
+})();
+</script>
+</body>
+</html>
