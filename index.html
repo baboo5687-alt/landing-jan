@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="theme-color" content="#04301f" />
 <title>DB손해보험 1월 과정 안내 | 부산 서면 사옥</title>
-<meta name="description" content="부업·N잡·프리랜서, 시간 여유 있는 분 누구나 부담 없이. DB손해보험 1월 과정 안내 (부산 서면 사옥)." />
+<meta name="description" content="부업·N잡·프리랜서, 시간 여유 있는 분 누구나 부담 없이. DB손해보험 1월 과정 안내 (부산 서면 사옥) · 수료금 최대 60만 원." />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
@@ -287,36 +287,77 @@
     color:var(--em-700);text-transform:uppercase;margin-bottom:8px;
   }
 
-  /* ── 카드 2 : 장점 ───────────────────── */
-  .benefits{display:flex;flex-direction:column;gap:7px}
-  .benefit{
+  /* ── 카드 2 : 과정 안내 · 수료금 ─────── */
+  .steps{display:flex;flex-direction:column;gap:8px}
+  .step-card{
     position:relative;
-    display:flex;gap:12px;
-    padding:13px 14px 13px 13px;
+    padding:10px 12px 11px;
     background:var(--paper);
     border:1px solid var(--line-2);
-    border-radius:var(--r-md);
+    border-radius:16px;
     box-shadow:var(--shadow-sm);
   }
-  .benefit .num{
-    flex:0 0 auto;
-    width:32px;height:32px;border-radius:10px;
-    display:flex;align-items:center;justify-content:center;
-    background:var(--em-50);
-    border:1px solid #d9eee2;
-    color:var(--em-700);
+  .step-card.s2{background:linear-gradient(180deg,#fffdf7,#fdf7ec);border-color:#efe0c2}
+  .step-top{display:flex;align-items:center;gap:8px;margin-bottom:6px}
+  .step-badge{
+    flex:0 0 auto;padding:3px 9px;border-radius:999px;
+    font-size:10px;font-weight:800;letter-spacing:.07em;line-height:1.4;
+    color:#fff;background:var(--em-600);
   }
-  .benefit .num svg{width:17px;height:17px}
-  .benefit h3{
-    margin:0 0 3px;font-size:14.6px;font-weight:800;letter-spacing:-0.025em;line-height:1.4;
+  .step-card.s2 .step-badge{background:#e8912f}
+  .step-title{
+    margin:0;font-size:14.4px;font-weight:800;letter-spacing:-0.03em;line-height:1.3;
   }
-  .benefit p{margin:0;font-size:12.5px;line-height:1.58;color:var(--ink-2);font-weight:500}
-  .benefit .tag{
-    display:inline-block;margin-top:6px;
-    font-size:11px;font-weight:800;letter-spacing:-0.01em;
-    color:var(--em-700);background:var(--em-50);
-    padding:3px 8px;border-radius:7px;
+  .step-title small{font-size:10.5px;font-weight:700;color:var(--muted);letter-spacing:0;margin-left:5px}
+  .step-meta{
+    display:flex;flex-wrap:wrap;gap:3px 11px;margin:0 0 8px;
+    font-size:12.1px;font-weight:600;line-height:1.5;color:var(--ink-2);
   }
+  .step-meta span{display:inline-flex;align-items:center;gap:5px}
+  .step-meta svg{width:12.5px;height:12.5px;flex:0 0 auto;color:var(--em-700)}
+  .step-card.s2 .step-meta svg{color:#c8811f}
+  .step-pay{
+    padding:7px 11px;border-radius:11px;
+    background:var(--em-50);border:1px solid #d5ecdf;
+  }
+  .pay-row{display:flex;align-items:center;justify-content:space-between;gap:8px}
+  .step-pay .lbl{font-size:10.6px;font-weight:800;color:var(--em-700);letter-spacing:-0.01em}
+  .step-pay .amt{font-size:14.6px;font-weight:800;color:var(--em-800);letter-spacing:-0.035em;white-space:nowrap}
+  .step-card.s2 .step-pay{background:#fdf4e3;border-color:#f1dcb2}
+  .step-card.s2 .step-pay .lbl{color:#a06a15}
+  .step-card.s2 .step-pay .amt{color:#8d560f}
+  .pay-bump{
+    margin-top:4px;padding-top:4px;border-top:1px dashed #ecd6ab;
+    font-size:10.8px;font-weight:800;color:#b0700f;letter-spacing:-0.02em;text-align:center;
+  }
+  .bonus{
+    display:flex;gap:10px;align-items:center;
+    padding:9px 12px;border-radius:14px;
+    background:linear-gradient(180deg,#fff7e6,#fbeecd);
+    border:1px solid #eed8a6;
+  }
+  .bonus .ic{
+    flex:0 0 auto;width:30px;height:30px;border-radius:10px;background:#fff;
+    display:flex;align-items:center;justify-content:center;color:#b57c17;
+    border:1px solid #f0e0bc;
+  }
+  .bonus .ic svg{width:16px;height:16px}
+  .bonus b{display:block;font-size:12.9px;font-weight:800;letter-spacing:-0.03em;color:#6d4d12;line-height:1.4}
+  .bonus b em{font-style:normal;color:#b8700c}
+  .bonus p{margin:1px 0 0;font-size:11.2px;font-weight:600;color:#8a6b30;line-height:1.45}
+  .pills3{display:flex;gap:6px}
+  .pills3 span{
+    flex:1 1 0;text-align:center;
+    padding:8px 3px;border-radius:11px;
+    font-size:11px;font-weight:800;letter-spacing:-0.02em;line-height:1.3;
+    color:var(--em-800);background:var(--em-50);
+    border:1px solid #d5ecdf;
+  }
+  .extra-line{
+    margin:9px 2px 0;text-align:center;
+    font-size:11.5px;font-weight:600;line-height:1.55;color:var(--muted);
+  }
+  .extra-line b{color:var(--em-700);font-weight:800}
   .card-note{
     display:flex;gap:8px;align-items:flex-start;
     margin-top:8px;padding:9px 13px;
@@ -683,17 +724,17 @@
             <p class="hero-sub" data-anim style="--d:240ms">
               부업·N잡이 궁금한 분, 시간 여유 있는 프리랜서,
               육아휴직·실업급여 중인 분까지.<br />
-              <strong>부담 없이 들으러 오세요.</strong> 하루만 들어도 괜찮아요.
+              <strong>부담 없이 들으러 오세요.</strong> 3일만 들어도 수료금 10만 원이에요.
             </p>
 
             <div class="chips" data-anim style="--d:310ms">
               <span class="chip">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
-                수료금 지원
+                최대 60만 원 수료금
               </span>
               <span class="chip">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
-                부분 참여 가능
+                부분·일정 조율
               </span>
               <span class="chip">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
@@ -722,63 +763,66 @@
         </section>
 
         <!-- ── 카드 2 ───────────────────── -->
-        <section class="card" id="card-2" aria-label="이 과정의 장점">
+        <section class="card" id="card-2" aria-label="과정 안내와 수료금">
           <div class="sec-head">
-            <span class="sec-eyebrow" data-anim style="--d:40ms">Why this course</span>
-            <h2 data-anim style="--d:90ms">왜 이 과정일까요?</h2>
-            <p data-anim style="--d:140ms">돈도, 시간도, 자유도 — 셋 다 챙기는 방식이에요.</p>
+            <span class="sec-eyebrow" data-anim style="--d:40ms">Course &amp; allowance</span>
+            <h2 data-anim style="--d:90ms">배우고, 수료금 받으세요</h2>
+            <p data-anim style="--d:140ms">기초 → 실무 2단계. 모두 이수하면 최대 60만 원이에요.</p>
           </div>
 
-          <div class="benefits">
-            <article class="benefit" data-anim style="--d:190ms">
-              <div class="num" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="6" width="19" height="13" rx="3"/><circle cx="12" cy="12.5" r="2.6"/><path d="M6 6V5a2 2 0 012-2h8a2 2 0 012 2v1"/></svg>
+          <div class="steps">
+            <article class="step-card" data-anim style="--d:190ms">
+              <div class="step-top">
+                <span class="step-badge">STEP 1</span>
+                <h3 class="step-title">기초 입문 과정<small>3일</small></h3>
               </div>
-              <div>
-                <h3>과정별 수료금 지급</h3>
-                <p>각 과정을 마치면 소정의 수료금을 드려요. 매일 나오지 않아도, 되는 날만 참여해도 괜찮습니다.</p>
-                <span class="tag">부분 참여 OK</span>
-              </div>
-            </article>
-
-            <article class="benefit" data-anim style="--d:240ms">
-              <div class="num" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 00-4-4H6a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="3.4"/><path d="M22 21v-2a4 4 0 00-3-3.87M16 3.5a3.4 3.4 0 010 6.6"/></svg>
-              </div>
-              <div>
-                <h3>대상은 넓게, 조건은 가볍게</h3>
-                <p>프리랜서·육아휴직·실업급여·N잡 준비 중 모두 가능해요. 경력과 전공은 상관없습니다.</p>
-                <span class="tag">누구나 참여 가능</span>
+              <p class="step-meta">
+                <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7.5V12l3 1.8"/></svg>오전 9:30 ~ 12:00</span>
+                <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="2.4"/><path d="M3.5 10h17M8 3.5v3M16 3.5v3"/></svg>3일간 · 주말 제외</span>
+              </p>
+              <div class="step-pay">
+                <div class="pay-row"><span class="lbl">수료금</span><span class="amt">10만 원 지급</span></div>
               </div>
             </article>
 
-            <article class="benefit" data-anim style="--d:290ms">
-              <div class="num" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M7 21h10M12 17v4"/><path d="M5 4h14v5a7 7 0 01-14 0V4z"/><path d="M9 9l2 2 4-4"/></svg>
+            <article class="step-card s2" data-anim style="--d:240ms">
+              <div class="step-top">
+                <span class="step-badge">STEP 2</span>
+                <h3 class="step-title">심화 실무 과정</h3>
               </div>
-              <div>
-                <h3>자격증 후 근무는 100% 자유</h3>
-                <p>취득 이후 활동 여부는 전적으로 본인 선택이에요. 실적을 강요하지 않습니다.</p>
-                <span class="tag">강요 없음</span>
+              <p class="step-meta">
+                <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7.5V12l3 1.8"/></svg>오전 9:30 ~ 오후 2:30</span>
+                <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11h16a1 1 0 011 1v1a7 7 0 01-7 7H10a7 7 0 01-7-7v-1a1 1 0 011-1z"/><path d="M8 7.5c0-1 1-1.5 1-2.5M12.5 7.5c0-1 1-1.5 1-2.5M17 7.5c0-1 1-1.5 1-2.5"/></svg>매일 식사 제공</span>
+              </p>
+              <div class="step-pay">
+                <div class="pay-row"><span class="lbl">수료금</span><span class="amt">20만 원 지급</span></div>
+                <div class="pay-bump">조기 신청 시 10만 원 추가 · 총 30만 원</div>
               </div>
             </article>
 
-            <article class="benefit" data-anim style="--d:340ms">
-              <div class="num" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.5l7.5 3v6c0 4.6-3.1 8.6-7.5 10-4.4-1.4-7.5-5.4-7.5-10v-6l7.5-3z"/><path d="M9 12l2 2 4-4.5"/></svg>
+            <article class="bonus" data-anim style="--d:290ms">
+              <div class="ic" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="9" r="5.5"/><path d="M8.5 13.5L7 22l5-2.6 5 2.6-1.5-8.5"/></svg>
               </div>
               <div>
-                <h3>평생 쓰는 보험 지식</h3>
-                <p>내 보험·가족 보험을 스스로 점검하는 눈. 어려운 약관을 내 편으로 읽는 법을 배웁니다.</p>
-                <span class="tag">한 번 배우면 평생</span>
+                <b>합격자 과정 5일 추가 수료 시 <em>+20만 원</em></b>
+                <p>기본 교육을 마친 뒤 5일 더 이수하면 드려요.</p>
               </div>
             </article>
           </div>
 
-          <div class="card-note" data-anim style="--d:400ms">
+          <div class="pills3" data-anim style="--d:340ms" aria-label="참여 방식">
+            <span>부분 참여 OK</span>
+            <span>개별 일정 조율</span>
+            <span>근무 강요 0%</span>
+          </div>
+
+          <div class="card-note" data-anim style="--d:390ms">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 16v-4M12 8.2v.1"/></svg>
-            <span>수료금 금액과 지급 기준은 과정마다 달라요. 상담 때 정확하게 안내드립니다.</span>
+            <span>STEP 1 10만 + STEP 2 30만(조기 신청) + 합격자 과정 20만 = <b>최대 60만 원</b>. 세부 지급 기준은 상담 때 한 번 더 확인해 드려요.</span>
           </div>
+
+          <p class="extra-line" data-anim style="--d:430ms">＋ 내 보험·가족 보험을 스스로 점검하는 <b>평생 쓰는 보험 지식</b>까지 함께 가져가요.</p>
         </section>
 
         <!-- ── 카드 3 ───────────────────── -->
@@ -816,7 +860,7 @@
               <summary><span class="q" aria-hidden="true">Q</span>수료금은 어떻게 받나요?
                 <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
               </summary>
-              <div class="a">과정별 <b>이수 기준</b>을 채우면 지급됩니다. 과정마다 기준과 금액이 달라 상담 시 정확히 안내드려요.</div>
+              <div class="a"><b>STEP 1</b> 기초 과정 10만 원, <b>STEP 2</b> 심화 과정 20만 원(조기 신청 시 총 30만 원)을 드려요. 기본 교육 후 합격자 과정 5일을 더 들으면 20만 원이 추가되고, STEP 2는 매일 식사가 제공돼요.</div>
             </details>
             <details>
               <summary><span class="q" aria-hidden="true">Q</span>경력이 없어도 되나요?
@@ -985,7 +1029,7 @@
   var nextLabel = document.getElementById('next-label');
   var nav = document.getElementById('nav');
   var LAST = cards.length - 1;
-  var NEXT_LABELS = ['장점 보기', '추천 대상 보기', '신청서 쓰기'];
+  var NEXT_LABELS = ['과정·수료금 보기', '추천 대상 보기', '신청서 쓰기'];
   var index = 0;
 
   function render() {
@@ -1133,30 +1177,24 @@
     errorBox.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
   }
 
-  function notifyByEmail(entry) {
-    var body = {
-      _subject: NOTIFY_SUBJECT,
-      _template: 'table',
-      _captcha: 'false',
-      '이름': entry.name,
-      '나이': entry.age,
-      '성별': entry.gender,
-      '전화번호': entry.phone,
-      '현재 상황': entry.job,
-      '문의사항': entry.note || '-',
-      '접수 시각': entry.created_at,
-      '접수 경로': '1월 과정 · 4장 카드형 페이지'
-    };
-    return fetch('https://formsubmit.co/ajax/' + NOTIFY_EMAIL, {
+  var GOOGLE_FORM_URL = 'https://docs.google.com/forms/d/e/1FAIpQLSf-mZBb78FA32XjB3A_BgiRKKqv28GciiH0rMWQCo75BSsDOA/formResponse';
+
+  function submitToGoogleForm(entry) {
+    var params = new URLSearchParams();
+    params.append('entry.67257306', entry.name);
+    params.append('entry.1174164778', entry.age);
+    params.append('entry.1662548942', entry.gender);
+    params.append('entry.1522186814', entry.phone);
+    params.append('entry.1457033562', entry.job);
+    params.append('entry.2040559999', entry.note || '-');
+
+    return fetch(GOOGLE_FORM_URL, {
       method: 'POST',
+      mode: 'no-cors',
       headers: {
-        'Content-Type': 'application/json',
-        'Accept': 'application/json'
+        'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'
       },
-      body: JSON.stringify(body)
-    }).then(function (res) {
-      if (!res.ok) throw new Error('메일 알림 실패 (' + res.status + ')');
-      return true;
+      body: params.toString()
     });
   }
 
@@ -1205,7 +1243,7 @@
     var original = submitBtn.textContent;
     submitBtn.textContent = '접수 중...';
 
-    notifyByEmail(entry).then(function () {
+    submitToGoogleForm(entry).then(function () {
       submitBtn.disabled = false;
       submitBtn.textContent = original;
       form.reset();
