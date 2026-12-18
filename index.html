@@ -598,6 +598,30 @@
   .next-steps b{font-size:12.4px;font-weight:800;color:#22332c;display:block;letter-spacing:-0.02em}
   .next-steps p{margin:0;font-size:11.5px;color:var(--muted);font-weight:500;line-height:1.5}
 
+  /* ── 카드 4 : 사업자 정보 ─────────────── */
+  .biz{
+    margin-top:14px;
+    padding:12px 13px calc(18px + env(safe-area-inset-bottom,0));
+    background:rgba(255,255,255,.66);
+    border:1px solid var(--line-2);
+    border-radius:var(--r-md);
+    box-shadow:var(--shadow-sm);
+  }
+  .biz .biz-head{
+    display:flex;align-items:center;gap:6px;
+    font-size:10.5px;font-weight:800;letter-spacing:.13em;text-transform:uppercase;
+    color:var(--muted);margin-bottom:7px;
+  }
+  .biz .biz-name{
+    font-size:13.2px;font-weight:800;letter-spacing:-0.025em;line-height:1.4;
+    color:#1b2b25;margin-bottom:6px;
+  }
+  .biz dl{margin:0;display:flex;flex-direction:column;gap:1px}
+  .biz dl > div{display:flex;gap:8px;font-size:11.5px;line-height:1.55;font-weight:500;color:var(--ink-2)}
+  .biz dt{flex:0 0 auto;width:84px;white-space:nowrap;font-weight:700;color:var(--muted);letter-spacing:-0.01em}
+  .biz dd{margin:0;flex:1 1 auto;min-width:0;word-break:keep-all;font-weight:600;color:#3a4a42}
+  .biz dd a{text-decoration:underline;text-underline-offset:2px;font-weight:700;color:var(--ink-2)}
+
   /* ── 하단 내비게이션 ─────────────────── */
   .nav{
     position:relative;z-index:6;flex:0 0 auto;
@@ -985,6 +1009,21 @@
               </button>
               <button class="btn btn-dark" type="submit" form="apply-form" id="submit-btn">상담 신청하기</button>
             </div>
+          </div>
+
+          <div class="biz" aria-label="사업자 정보">
+            <div class="biz-head">
+              <svg viewBox="0 0 24 24" width="11" height="11" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4.5" width="18" height="15" rx="2.2"/><path d="M7.5 9h9M7.5 13h9M7.5 17h5"/></svg>
+              사업자 정보
+            </div>
+            <div class="biz-name">디비손해보험 주식회사</div>
+            <dl>
+              <div><dt>사업자등록번호</dt><dd>201-81-45593</dd></div>
+              <div><dt>대표</dt><dd>정종표</dd></div>
+              <div><dt>사업장 주소</dt><dd>부산광역시 부산진구 중앙대로 742, 9층</dd></div>
+              <div><dt>모집 담당자</dt><dd>안지영</dd></div>
+              <div><dt>연락처</dt><dd><a href="tel:01050063890">010-5006-3890</a></dd></div>
+            </dl>
           </div>
         </section>
 
